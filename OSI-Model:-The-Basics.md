@@ -1,6 +1,3 @@
-Here’s the OSI model explanation in Markdown format:
-
-```markdown
 # OSI Model: The Basics
 
 The **OSI model** (Open Systems Interconnection model) is a key framework in networking. It provides a set of rules that helps different devices (like computers, phones, and servers) communicate over a network, even if they’re from different companies. This model gives everyone a **standard way to send, receive, and understand data** on a network.
@@ -30,6 +27,3 @@ As data moves down through each layer, it goes through a process called **encaps
 ## Summary
 
 The OSI model’s seven layers help devices communicate over a network by providing a clear structure for handling and sending data. Each layer adds or processes specific information, making sure that data can travel from one device to another smoothly and accurately.
-```
-
-This Markdown format will display cleanly on GitHub or any Markdown viewer, breaking down the OSI model step-by-step.
